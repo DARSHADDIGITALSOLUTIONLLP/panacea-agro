@@ -1170,7 +1170,7 @@ img {
    ========================================================================== */
 .page-hero {
   position: relative;
-  background: var(--brand-deep);
+  background: #0a4d24;
   padding: 82px 0 92px;
   overflow: hidden;
 }
@@ -1180,7 +1180,7 @@ img {
   inset: 0;
   background-size: cover;
   background-position: center;
-  opacity: 0.28;
+  opacity: 0.75;
   transform: scale(1.03);
 }
 
@@ -1188,7 +1188,7 @@ img {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(120deg, rgba(4, 25, 13, 0.94) 0%, rgba(10, 106, 30, 0.68) 100%);
+  background: linear-gradient(108deg, rgba(5, 42, 22, 0.72) 0%, rgba(10, 106, 30, 0.44) 55%, rgba(16, 185, 129, 0.22) 100%);
   z-index: 1;
 }
 
@@ -1202,6 +1202,12 @@ img {
   font-size: clamp(2rem, 3.8vw, 3.1rem);
   font-weight: 800;
   margin-bottom: 12px;
+  text-shadow: 0 2px 14px rgba(4, 25, 13, 0.35);
+}
+
+.page-hero p.lead {
+  color: rgba(255, 255, 255, 0.92) !important;
+  text-shadow: 0 1px 8px rgba(4, 25, 13, 0.32);
 }
 
 .page-breadcrumb {
