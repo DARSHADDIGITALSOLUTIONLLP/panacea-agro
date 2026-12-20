@@ -3591,3 +3591,5 @@ img {
     height: 300px;
   }
 }
+
+#whoWeAre, #categoriesSection, #featuredProducts, #whyChooseUs, #cropSolutions, #fieldGallery { scroll-margin-top: 76px; }

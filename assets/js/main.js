@@ -8,6 +8,8 @@
   'use strict';
 
   const BASKET_KEY = 'panacea_enquiry_basket_v1';
+  /* Set false to re-enable links to about.html / products.html / gallery.html / contact.html */
+  const HOME_ONLY_MODE = true;
 
   const escapeHTML = (str) =>
     String(str ?? '').replace(/[&<>"']/g, (ch) => ({
@@ -273,11 +275,9 @@
         <div id="basketItemsWrap" class="flex-grow-1 overflow-auto pe-1"></div>
         <div class="border-top pt-3 mt-3">
           <div class="d-grid gap-2">
-            <a href="contact.html?from=basket" class="btn btn-panacea" id="basketSubmitLink">
-              <i class="bi bi-send-check"></i> Request Quote for Shortlist
-            </a>
-            <a href="#" target="_blank" rel="noopener" class="btn btn-outline-panacea" id="basketWhatsappLink">
-              <i class="bi bi-whatsapp"></i> Share Shortlist on WhatsApp
+            ${HOME_ONLY_MODE ? '' : `<a href="contact.html?from=basket" class="btn btn-panacea" id="basketSubmitLink"><i class="bi bi-send-check"></i> Request Quote for Shortlist</a>`}
+            <a href="#" target="_blank" rel="noopener" class="btn ${HOME_ONLY_MODE ? 'btn-panacea' : 'btn-outline-panacea'}" id="basketWhatsappLink">
+              <i class="bi bi-whatsapp"></i> Send Shortlist on WhatsApp
             </a>
             <button type="button" class="btn btn-link btn-sm text-muted text-decoration-none" id="basketClearBtn">
               <i class="bi bi-trash3 me-1"></i>Clear all items
@@ -309,7 +309,7 @@
           <div class="info-icon-circle mx-auto mb-3"><i class="bi bi-basket"></i></div>
           <h6 class="fw-bold mb-1">Your enquiry list is empty</h6>
           <p class="small text-muted mb-3">Browse our 12 agro-input categories and shortlist formulations to request pricing or dealership info.</p>
-          <a href="products.html" class="btn btn-outline-panacea btn-sm">Explore Catalogue</a>
+          <a href="${HOME_ONLY_MODE ? '#featuredProducts' : 'products.html'}" ${HOME_ONLY_MODE ? 'data-bs-dismiss="offcanvas"' : ''} class="btn btn-outline-panacea btn-sm">Explore Catalogue</a>
         </div>`;
       if (submitLink) submitLink.classList.add('disabled');
       if (waLink) waLink.classList.add('disabled');
@@ -413,8 +413,8 @@
               <button type="button" class="btn btn-outline-panacea btn-sm" id="pdAddBasketBtn">
                 <i class="bi bi-bag-plus"></i> Add to Shortlist
               </button>
-              <a href="contact.html" class="btn btn-panacea btn-sm" id="pdEnquireBtn">
-                <i class="bi bi-send"></i> Send Enquiry
+              <a href="${HOME_ONLY_MODE ? 'https://wa.me/919822000000' : 'contact.html'}" ${HOME_ONLY_MODE ? 'target="_blank" rel="noopener"' : ''} class="btn btn-panacea btn-sm" id="pdEnquireBtn">
+                <i class="bi ${HOME_ONLY_MODE ? 'bi-whatsapp' : 'bi-send'}"></i> ${HOME_ONLY_MODE ? 'WhatsApp Enquiry' : 'Send Enquiry'}
               </a>
             </div>
           </div>
@@ -433,7 +433,13 @@
     modal.querySelector('#pdCategory').textContent = `${cat ? cat.name : 'Agro Input'} · ${p.code}`;
     modal.querySelector('#pdName').textContent = p.name;
     modal.querySelector('#pdAddBasketBtn').onclick = () => window.addToEnquiryBasket(p.id);
-    modal.querySelector('#pdEnquireBtn').href = `contact.html?product=${encodeURIComponent(p.name)}`;
+    const enqBtn = modal.querySelector('#pdEnquireBtn');
+    if (HOME_ONLY_MODE) {
+      const waBase = (window.PANACEA_COMPANY && window.PANACEA_COMPANY.whatsappHref) || 'https://wa.me/919822000000';
+      enqBtn.href = `${waBase}?text=${encodeURIComponent(`Hello Panacea Agro India Pvt. Ltd., please share details & pricing for ${p.name} (${p.code}).`)}`;
+    } else {
+      enqBtn.href = `contact.html?product=${encodeURIComponent(p.name)}`;
+    }
 
     const benefitsHTML = (p.benefits || [])
       .map((b) => `<li class="d-flex gap-2 mb-2"><i class="bi bi-check-circle-fill text-brand mt-1 flex-shrink-0"></i><span>${escapeHTML(b)}</span></li>`)
@@ -555,8 +561,8 @@
             <button type="button" class="btn btn-outline-panacea btn-sm" onclick="window.print()">
               <i class="bi bi-printer"></i> Print / Save as PDF
             </button>
-            <a href="contact.html" class="btn btn-panacea btn-sm">
-              <i class="bi bi-envelope"></i> Request Official Copy
+            <a href="${HOME_ONLY_MODE ? 'https://wa.me/919822000000?text=Hello%20Panacea%20Agro%20India%20Pvt.%20Ltd.%2C%20please%20share%20your%20official%20product%20brochure%20PDF.' : 'contact.html'}" ${HOME_ONLY_MODE ? 'target="_blank" rel="noopener"' : ''} class="btn btn-panacea btn-sm">
+              <i class="bi ${HOME_ONLY_MODE ? 'bi-whatsapp' : 'bi-envelope'}"></i> Request Official Copy
             </a>
           </div>
         </div>
@@ -621,9 +627,11 @@
     if (catSliderTrack && window.PANACEA_CATEGORIES) {
       const buildCatCard = (c, isClone = false) => {
         const count = (window.PANACEA_PRODUCTS || []).filter((p) => p.category === c.id).length;
+        const href = HOME_ONLY_MODE ? '#featuredProducts' : `products.html?cat=${encodeURIComponent(c.id)}`;
+        const clickAttr = HOME_ONLY_MODE ? `onclick="selectHomeCategory('${escapeHTML(c.id)}')"` : '';
         return `
           <div class="cslider-item-cat" ${isClone ? 'aria-hidden="true"' : ''}>
-            <a href="products.html?cat=${encodeURIComponent(c.id)}" class="text-decoration-none d-block h-100" ${isClone ? 'tabindex="-1"' : ''}>
+            <a href="${href}" ${clickAttr} class="text-decoration-none d-block h-100" ${isClone ? 'tabindex="-1"' : ''}>
               <article class="cat-card">
                 <div class="cat-card-media">
                   <span class="cat-card-count">${count} Items</span>
@@ -705,6 +713,11 @@
             items.map((p) => buildProdSlide(p, false)).join('') +
             items.map((p) => buildProdSlide(p, true)).join('');
         }
+      };
+
+      window.selectHomeCategory = (catId) => {
+        homeChips.forEach((c) => c.classList.toggle('active', c.dataset.filter === catId));
+        renderHomeProds(catId);
       };
 
       renderHomeProds('all');
