@@ -8,8 +8,8 @@
   'use strict';
 
   const BASKET_KEY = 'panacea_enquiry_basket_v1';
-  /* Set false to re-enable links to about.html / products.html / gallery.html / contact.html */
-  const HOME_ONLY_MODE = true;
+  /* Multi-page mode active across Home, About Us, Products, Gallery, and Contact Us */
+  const HOME_ONLY_MODE = false;
 
   const escapeHTML = (str) =>
     String(str ?? '').replace(/[&<>"']/g, (ch) => ({
