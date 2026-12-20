@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalogue | Panacea Agro India Pvt. Ltd.</title>
+  <meta name="description" content="Browse all 12 agro-input categories from Panacea Agro India Pvt. Ltd. — bio pesticides, bio fertilizers, fungicides, micronutrients, water-soluble NPK, chelates, herbicides, and hybrid seeds.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- Top Bar -->
+  <div class="topbar d-none d-lg-block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <span><i class="bi bi-geo-alt-fill text-lime me-1"></i> Panchvati, Nashik, Maharashtra - 422003</span>
+          <span class="topbar-divider">|</span>
+          <a href="tel:+919822000000"><i class="bi bi-telephone-fill text-lime me-1"></i> +91 98220 00000</a>
+          <span class="topbar-divider">|</span>
+          <a href="mailto:info@panaceaagroindia.com"><i class="bi bi-envelope-fill text-lime me-1"></i> info@panaceaagroindia.com</a>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span><i class="bi bi-clock text-lime me-1"></i> Mon–Sat: 9:30 AM – 6:30 PM</span>
+          <div class="topbar-social d-flex gap-1">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg site-navbar" id="siteNavbar">
+    <div class="container">
+      <a class="navbar-brand py-1" href="index.html">
+        <img src="assets/img/panacea-logo.png" alt="Panacea Agro India Pvt. Ltd." class="navbar-brand-img">
+      </a>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button type="button" class="basket-nav-btn" data-bs-toggle="offcanvas" data-bs-target="#enquiryBasketDrawer" aria-label="Open Enquiry Shortlist">
+          <i class="bi bi-bag-check"></i><span class="basket-count is-empty">0</span>
+        </button>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="primaryNav">
+        <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <div class="nav-link-split">
+              <a class="nav-link dropdown-toggle-plain flex-grow-1" href="about.html">About Us</a>
+              <button type="button" class="mobile-sub-toggle d-lg-none" aria-expanded="false" aria-label="Toggle About Us menu"><i class="bi bi-chevron-down"></i></button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="about.html"><i class="bi bi-building"></i> Who We Are</a></li>
+              <li><a class="dropdown-item" href="about.html#why-choose-us"><i class="bi bi-patch-check"></i> Why Choose Us</a></li>
+              <li><a class="dropdown-item" href="about.html#rd-quality"><i class="bi bi-clipboard2-pulse"></i> R&amp;D &amp; Quality</a></li>
+              <li><a class="dropdown-item" href="about.html#our-journey"><i class="bi bi-signpost-split"></i> Our Journey</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown dropdown-mega">
+            <div class="nav-link-split">
+              <a class="nav-link dropdown-toggle-plain active flex-grow-1" href="products.html">Products</a>
+              <button type="button" class="mobile-sub-toggle d-lg-none" aria-expanded="false" aria-label="Toggle Products menu"><i class="bi bi-chevron-down"></i></button>
+            </div>
+            <div class="dropdown-menu">
+              <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-3 gap-2">
+                <div>
+                  <div class="fw-bold text-heading">Complete Agro-Input Portfolio</div>
+                  <small class="text-muted">Explore 12 specialized categories built for healthier soil and higher yields</small>
+                </div>
+                <a href="products.html" class="btn btn-panacea btn-sm">View All Products <i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="row g-2" id="megaProductsGrid"></div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0 pb-2 pb-lg-0">
+          <button type="button" class="basket-nav-btn d-none d-lg-inline-flex" data-bs-toggle="offcanvas" data-bs-target="#enquiryBasketDrawer" title="Enquiry Shortlist" aria-label="Open Enquiry Shortlist">
+            <i class="bi bi-bag-check"></i><span class="basket-count is-empty">0</span>
+          </button>
+          <a href="contact.html" class="btn btn-panacea btn-sm px-4 py-2">Enquire Now <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('assets/img/hero-orchard.jpg');"></div>
+    <div class="container">
+      <div class="page-breadcrumb">
+        <a href="index.html">Home</a> <i class="bi bi-chevron-right small"></i> <span>Product Catalogue</span>
+      </div>
+      <h1>Our Agro-Input Product Range</h1>
+      <p class="lead text-white-50 mb-0" style="max-width:680px;">Search and filter across 12 crop nutrition, protection, bio-input, and hybrid seed categories. Shortlist items for a combined dealer or bulk quotation.</p>
+    </div>
+  </section>
+  <svg class="section-wave" viewBox="0 0 1440 50" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="margin-top:-42px; position:relative; z-index:3;">
+    <path d="M0 24C480 62 960 -6 1440 26V50H0V24Z" fill="#ffffff"/>
+  </svg>
+
+  <!-- Interactive Catalogue Filter Bar + Grid -->
+  <section class="section-pad-sm bg-white">
+    <div class="container">
+      <div class="bg-soft border rounded-4 p-3 p-md-4 mb-4 shadow-sm">
+        <div class="row g-3 align-items-center mb-3">
+          <div class="col-lg-6">
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0 rounded-start-pill ps-3 text-brand"><i class="bi bi-search"></i></span>
+              <input type="search" id="catalogueSearch" class="form-control border-start-0 rounded-end-pill py-2" placeholder="Search by product name, crop, ingredient, or code (e.g. grapes, zinc, neem)...">
+            </div>
+          </div>
+          <div class="col-sm-7 col-lg-3">
+            <select id="catalogueSort" class="form-select rounded-pill py-2" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="name-desc">Name: Z to A</option>
+              <option value="code">Code: Ascending</option>
+            </select>
+          </div>
+          <div class="col-sm-5 col-lg-3 d-flex align-items-center justify-content-sm-end gap-2">
+            <div class="btn-group" role="group" aria-label="Layout toggle">
+              <button type="button" class="btn btn-outline-panacea btn-sm active px-3" id="viewGridBtn" title="Grid view"><i class="bi bi-grid-3x3-gap"></i></button>
+              <button type="button" class="btn btn-outline-panacea btn-sm px-3" id="viewListBtn" title="List view"><i class="bi bi-list-ul"></i></button>
+            </div>
+            <button type="button" class="btn btn-panacea btn-sm" data-bs-toggle="offcanvas" data-bs-target="#enquiryBasketDrawer">
+              <i class="bi bi-bag-check"></i> Shortlist
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile-only Open / Close Categories Button -->
+        <button type="button" class="mobile-cats-toggle d-md-none w-100" data-bs-toggle="collapse" data-bs-target="#catalogueChipsCollapse" aria-expanded="false" aria-controls="catalogueChipsCollapse" id="mobileCatsToggleBtn">
+          <span class="d-inline-flex align-items-center gap-2 min-w-0">
+            <i class="bi bi-funnel-fill text-brand"></i>
+            <span class="fw-bold text-heading text-truncate">Categories: <span id="mobileActiveCatLabel" class="text-brand">All</span></span>
+          </span>
+          <span class="d-inline-flex align-items-center gap-1 flex-shrink-0">
+            <span class="mobile-cats-state" id="mobileCatsStateLabel">Open</span>
+            <i class="bi bi-chevron-down mobile-cats-chevron"></i>
+          </span>
+        </button>
+
+        <div class="collapse d-md-block mt-2 mt-md-0" id="catalogueChipsCollapse">
+          <div class="filter-chip-bar" id="catalogueCategoryChips">
+            <!-- Populated dynamically by main.js -->
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+        <div class="fw-semibold text-heading" id="catalogueResultCount">Loading catalogue...</div>
+        <div class="small text-muted"><i class="bi bi-info-circle text-brand me-1"></i>Illustrative product specifications — verify statutory CIB&amp;RC / FCO label prior to field use.</div>
+      </div>
+
+      <div class="row g-4" id="catalogueGrid">
+        <!-- Populated dynamically by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-pad-sm bg-soft">
+    <div class="container">
+      <div class="cta-banner reveal reveal-zoom">
+        <div class="row g-4 align-items-center position-relative" style="z-index:2;">
+          <div class="col-lg-7 text-white">
+            <h2 class="text-white fw-bold mb-2">Need a Complete Printed Catalogue or Bulk Rate Card?</h2>
+            <p class="text-white-50 mb-0">Preview our printable brochure sheet or share your enquiry shortlist directly with our sales desk.</p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+              <button type="button" class="btn btn-lime" onclick="openBrochurePreview('master-catalogue')"><i class="bi bi-journal-text"></i> Catalogue Preview</button>
+              <a href="contact.html?from=basket" class="btn btn-glass-light"><i class="bi bi-send"></i> Send Shortlist</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer pt-5">
+    <div class="container pt-3 pb-4">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <div class="footer-logo-badge"><img src="assets/img/panacea-logo.png" alt="Panacea Agro India Pvt. Ltd."></div>
+          <p class="small mb-4 pe-lg-3">Dedicated to delivering reliable, eco-conscious agrochemicals, bio-fertilizers, chelated micronutrients, water-soluble fertilizers, and quality hybrid seeds.</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="footer-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small text-lime"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small text-lime"></i> About Us</a></li>
+            <li><a href="about.html#why-choose-us"><i class="bi bi-chevron-right small text-lime"></i> Why Choose Us</a></li>
+            <li><a href="about.html#rd-quality"><i class="bi bi-chevron-right small text-lime"></i> R&amp;D &amp; Quality</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right small text-lime"></i> Products</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right small text-lime"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small text-lime"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?cat=bio-pesticides"><i class="bi bi-chevron-right small text-lime"></i> Bio Pesticides</a></li>
+            <li><a href="products.html?cat=bio-fertilizers"><i class="bi bi-chevron-right small text-lime"></i> Bio Fertilizers</a></li>
+            <li><a href="products.html?cat=all-fungicides"><i class="bi bi-chevron-right small text-lime"></i> Fungicides</a></li>
+            <li><a href="products.html?cat=micro-nutrients"><i class="bi bi-chevron-right small text-lime"></i> Micro Nutrients</a></li>
+            <li><a href="products.html?cat=water-soluble"><i class="bi bi-chevron-right small text-lime"></i> Water Soluble</a></li>
+            <li><a href="products.html?cat=edta-chelated"><i class="bi bi-chevron-right small text-lime"></i> EDTA Chelated</a></li>
+            <li><a href="products.html?cat=npk-fertilizers"><i class="bi bi-chevron-right small text-lime"></i> NPK Fertilizers</a></li>
+            <li><a href="products.html?cat=seeds"><i class="bi bi-chevron-right small text-lime"></i> Hybrid Seeds</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Get In Touch</h4>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Shop No. 6, Sr. No. 1560/1, Near English School, Panchvati, Nashik, Maharashtra - 422003, India</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><a href="tel:+919822000000" class="text-white text-decoration-none">+91 98220 00000 <small class="text-white-50">(Placeholder)</small></a></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><a href="mailto:info@panaceaagroindia.com" class="text-white text-decoration-none">info@panaceaagroindia.com</a></div>
+          <form class="footer-newsletter-form mt-3">
+            <label class="small text-white-50 mb-2 d-block">Subscribe for seasonal crop advisories</label>
+            <div class="input-group">
+              <input type="email" class="form-control bg-white border-0 rounded-start-pill ps-3" placeholder="Your email address" required>
+              <button class="btn btn-lime rounded-end-pill px-3" type="submit" aria-label="Subscribe"><i class="bi bi-send-fill"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+          <div>&copy; <span class="js-current-year">2026</span> <strong>Panacea Agro India Pvt. Ltd.</strong> All rights reserved.</div>
+          <div class="footer-credit">
+            Designed and Developed by <a href="https://dddigitalsolution.com/" target="_blank" rel="noopener" class="credit-link">Darshand Digital Solution LLP</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-stack no-print">
+    <button type="button" class="fab-backtop" id="fabBackTop" aria-label="Back to top">
+      <svg viewBox="0 0 48 48"><circle class="track" cx="24" cy="24" r="22"></circle><circle class="progress" cx="24" cy="24" r="22"></circle></svg>
+      <i class="bi bi-arrow-up fw-bold position-relative"></i>
+    </button>
+    <a href="https://wa.me/919822000000" target="_blank" rel="noopener" class="fab-whatsapp" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

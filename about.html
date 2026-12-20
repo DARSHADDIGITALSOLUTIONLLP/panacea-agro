@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us, Why Choose Us &amp; R&amp;D | Panacea Agro India Pvt. Ltd.</title>
+  <meta name="description" content="Learn about Panacea Agro India Pvt. Ltd. — our Nashik roots, mission, vision, why growers choose us, R&amp;D quality workflow, and journey milestones.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <div class="topbar d-none d-lg-block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <span><i class="bi bi-geo-alt-fill text-lime me-1"></i> Panchvati, Nashik, Maharashtra - 422003</span>
+          <span class="topbar-divider">|</span>
+          <a href="tel:+919822000000"><i class="bi bi-telephone-fill text-lime me-1"></i> +91 98220 00000</a>
+          <span class="topbar-divider">|</span>
+          <a href="mailto:info@panaceaagroindia.com"><i class="bi bi-envelope-fill text-lime me-1"></i> info@panaceaagroindia.com</a>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span><i class="bi bi-clock text-lime me-1"></i> Mon–Sat: 9:30 AM – 6:30 PM</span>
+          <div class="topbar-social d-flex gap-1">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar (5 Core Pages) -->
+  <nav class="navbar navbar-expand-lg site-navbar" id="siteNavbar">
+    <div class="container">
+      <a class="navbar-brand py-1" href="index.html">
+        <img src="assets/img/panacea-logo.png" alt="Panacea Agro India Pvt. Ltd." class="navbar-brand-img">
+      </a>
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button type="button" class="basket-nav-btn" data-bs-toggle="offcanvas" data-bs-target="#enquiryBasketDrawer" aria-label="Open Enquiry Shortlist">
+          <i class="bi bi-bag-check"></i><span class="basket-count is-empty">0</span>
+        </button>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="primaryNav">
+        <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <div class="nav-link-split">
+              <a class="nav-link dropdown-toggle-plain active flex-grow-1" href="about.html">About Us</a>
+              <button type="button" class="mobile-sub-toggle d-lg-none" aria-expanded="false" aria-label="Toggle About Us menu"><i class="bi bi-chevron-down"></i></button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="about.html"><i class="bi bi-building"></i> Who We Are</a></li>
+              <li><a class="dropdown-item" href="#why-choose-us"><i class="bi bi-patch-check"></i> Why Choose Us</a></li>
+              <li><a class="dropdown-item" href="#rd-quality"><i class="bi bi-clipboard2-pulse"></i> R&amp;D &amp; Quality</a></li>
+              <li><a class="dropdown-item" href="#our-journey"><i class="bi bi-signpost-split"></i> Our Journey</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown dropdown-mega">
+            <div class="nav-link-split">
+              <a class="nav-link dropdown-toggle-plain flex-grow-1" href="products.html">Products</a>
+              <button type="button" class="mobile-sub-toggle d-lg-none" aria-expanded="false" aria-label="Toggle Products menu"><i class="bi bi-chevron-down"></i></button>
+            </div>
+            <div class="dropdown-menu">
+              <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-3 gap-2">
+                <div>
+                  <div class="fw-bold text-heading">Complete Agro-Input Portfolio</div>
+                  <small class="text-muted">Explore 12 specialized categories built for healthier soil and higher yields</small>
+                </div>
+                <a href="products.html" class="btn btn-panacea btn-sm">View All Products <i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="row g-2" id="megaProductsGrid"></div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0 pb-2 pb-lg-0">
+          <button type="button" class="basket-nav-btn d-none d-lg-inline-flex" data-bs-toggle="offcanvas" data-bs-target="#enquiryBasketDrawer" title="Enquiry Shortlist" aria-label="Open Enquiry Shortlist">
+            <i class="bi bi-bag-check"></i><span class="basket-count is-empty">0</span>
+          </button>
+          <a href="contact.html" class="btn btn-panacea btn-sm px-4 py-2">Enquire Now <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('assets/img/about-aerial.jpg');"></div>
+    <div class="container">
+      <div class="page-breadcrumb">
+        <a href="index.html">Home</a> <i class="bi bi-chevron-right small"></i> <span>About Us</span>
+      </div>
+      <h1>About Panacea Agro India Pvt. Ltd.</h1>
+      <p class="lead text-white-50 mb-3" style="max-width:680px;">Bridging traditional Indian agricultural wisdom with residue-conscious crop nutrition, R&amp;D quality, and grower trust.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#why-choose-us" class="btn btn-lime btn-sm px-3">Why Choose Us</a>
+        <a href="#rd-quality" class="btn btn-glass-light btn-sm px-3">R&amp;D &amp; Quality</a>
+        <a href="#our-journey" class="btn btn-glass-light btn-sm px-3">Our Journey</a>
+      </div>
+    </div>
+  </section>
+  <svg class="section-wave" viewBox="0 0 1440 50" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="margin-top:-42px; position:relative; z-index:3;">
+    <path d="M0 24C480 62 960 -6 1440 26V50H0V24Z" fill="#ffffff"/>
+  </svg>
+
+  <!-- Who We Are + Mission/Vision -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="row g-5 align-items-center mb-5">
+        <div class="col-lg-6 reveal reveal-left">
+          <div class="about-media-stack">
+            <div class="about-exp-badge">
+              <div class="badge-num">Nashik</div>
+              <div class="badge-txt">Registered HQ</div>
+            </div>
+            <div class="about-main-img"><img src="assets/img/hero-vineyard.jpg" alt="Nashik vineyard nurtured with balanced nutrition"></div>
+            <div class="about-float-img"><img src="assets/img/hero-lab.jpg" alt="Quality testing lab at Panacea Agro"></div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-right">
+          <span class="section-eyebrow">Who We Are</span>
+          <h2 class="section-title">Committed to Thriving Soils &amp; Prosperous Growers</h2>
+          <p><strong>Panacea Agro India Pvt. Ltd.</strong> operates out of Panchvati, Nashik — one of India’s premier horticulture and export agriculture belts. Our goal is straightforward: deliver clean, reliable, and science-backed agro inputs that strengthen soil biology and maximize marketable yields.</p>
+          <p class="mb-4">Spanning 12 product lines — bio pesticides, bio fertilizers, fungicides, micronutrients, EDTA/Amino/Fulvic chelates, water-soluble NPK fertilizers, crop protection, herbicides, and hybrid seeds — we support growers and dealers with dependable consistency.</p>
+          <div class="row g-3">
+            <div class="col-sm-4"><div class="p-3 rounded-4 bg-soft border text-center"><div class="fw-bold text-brand fs-4">12</div><div class="small text-heading fw-semibold">Categories</div></div></div>
+            <div class="col-sm-4"><div class="p-3 rounded-4 bg-soft border text-center"><div class="fw-bold text-brand fs-4">31+</div><div class="small text-heading fw-semibold">Formulations</div></div></div>
+            <div class="col-sm-4"><div class="p-3 rounded-4 bg-soft border text-center"><div class="fw-bold text-brand fs-4">100%</div><div class="small text-heading fw-semibold">Quality Focus</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 reveal reveal-up delay-1"><div class="info-card"><div class="info-icon-circle"><i class="bi bi-bullseye"></i></div><h3 class="fs-5 fw-bold mb-2">Our Mission</h3><p class="small mb-0">Empower growers with innovative, cost-effective, and environmentally responsible agro solutions backed by transparent guidance and dependable supply.</p></div></div>
+        <div class="col-lg-4 reveal reveal-up delay-2"><div class="info-card"><div class="info-icon-circle"><i class="bi bi-eye"></i></div><h3 class="fs-5 fw-bold mb-2">Our Vision</h3><p class="small mb-0">Be a trusted partner in sustainable Indian agriculture by advancing living soil ecosystems, precision nutrition, and residue-free protection.</p></div></div>
+        <div class="col-lg-4 reveal reveal-up delay-3"><div class="info-card"><div class="info-icon-circle"><i class="bi bi-shield-check"></i></div><h3 class="fs-5 fw-bold mb-2">Quality Policy</h3><p class="small mb-0">Prioritize raw material purity, clean drip solubility, accurate active concentration, tamper-proof containers, and clear statutory label instructions.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us (Consolidated from removed page) -->
+  <section class="section-pad bg-soft" id="why-choose-us" style="scroll-margin-top:80px;">
+    <div class="container">
+      <div class="text-center mb-4 reveal reveal-up">
+        <span class="section-eyebrow">Why Choose Us</span>
+        <h2 class="section-title">Conventional vs. Panacea Bio-Integrated Approach</h2>
+      </div>
+      <div class="table-responsive rounded-4 shadow-sm border bg-white reveal reveal-up">
+        <table class="table table-hover align-middle mb-0 comparison-table">
+          <thead class="bg-emerald text-white">
+            <tr>
+              <th class="py-3 px-4" style="width:28%;">Parameter</th>
+              <th class="py-3 px-4" style="width:36%;">Conventional Heavy-Chemical Approach</th>
+              <th class="py-3 px-4 text-lime" style="width:36%;">Panacea Agro Bio-Integrated Approach</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="fw-bold text-heading px-4 py-3">Soil Microbial Health</td><td class="px-4 py-3 text-muted"><i class="bi bi-x-circle text-danger me-2"></i>Gradually depletes organic carbon &amp; microbes</td><td class="px-4 py-3 fw-semibold text-brand"><i class="bi bi-check-circle-fill me-2"></i>Rebuilds living soils via VAM, PSB, KMB &amp; Humic</td></tr>
+            <tr><td class="fw-bold text-heading px-4 py-3">Nutrient Availability</td><td class="px-4 py-3 text-muted"><i class="bi bi-x-circle text-danger me-2"></i>High soil fixation in alkaline soils</td><td class="px-4 py-3 fw-semibold text-brand"><i class="bi bi-check-circle-fill me-2"></i>EDTA, Amino &amp; Fulvic chelates boost uptake</td></tr>
+            <tr><td class="fw-bold text-heading px-4 py-3">Drip System Safety</td><td class="px-4 py-3 text-muted"><i class="bi bi-x-circle text-danger me-2"></i>Risk of sedimentation &amp; blocked emitters</td><td class="px-4 py-3 fw-semibold text-brand"><i class="bi bi-check-circle-fill me-2"></i>100% water-soluble grades &amp; clean liquids</td></tr>
+            <tr><td class="fw-bold text-heading px-4 py-3">Pest Resistance Risk</td><td class="px-4 py-3 text-muted"><i class="bi bi-x-circle text-danger me-2"></i>Rapid buildup with repeated single sprays</td><td class="px-4 py-3 fw-semibold text-brand"><i class="bi bi-check-circle-fill me-2"></i>Balanced rotation with botanical &amp; microbial care</td></tr>
+            <tr><td class="fw-bold text-heading px-4 py-3">Export &amp; Shelf Quality</td><td class="px-4 py-3 text-muted"><i class="bi bi-x-circle text-danger me-2"></i>Higher residue concern near harvest</td><td class="px-4 py-3 fw-semibold text-brand"><i class="bi bi-check-circle-fill me-2"></i>Supports MRL-conscious, glossy, firm harvests</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- R&D & Quality Pipeline (Consolidated from removed page) -->
+  <section class="section-pad bg-white" id="rd-quality" style="scroll-margin-top:80px;">
+    <div class="container">
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-lg-7 reveal reveal-left">
+          <span class="section-eyebrow">R&amp;D &amp; Quality</span>
+          <h2 class="section-title mb-2">Five-Stage Formulation &amp; Testing Workflow</h2>
+          <p class="mb-0">Every formulation is screened for cold solubility, pH buffering, tank-mix stability, and crop-safety margins before reaching farmers.</p>
+        </div>
+        <div class="col-lg-5 reveal reveal-right">
+          <div class="rounded-4 overflow-hidden shadow-md border"><img src="assets/img/rd-lab.jpg" alt="Agronomy researcher examining plant health" class="w-100 object-fit-cover" style="aspect-ratio:16/9;"></div>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg reveal reveal-up delay-1"><div class="pipeline-step"><span class="pipeline-num">01</span><h3 class="fs-6 fw-bold mb-1">Soil &amp; Pest Study</h3><p class="small mb-0">Mapping deficiency trends, salinity, and pest pressure.</p></div></div>
+        <div class="col-md-6 col-lg reveal reveal-up delay-2"><div class="pipeline-step"><span class="pipeline-num">02</span><h3 class="fs-6 fw-bold mb-1">Smart Blending</h3><p class="small mb-0">Pairing actives with buffered carriers for stability.</p></div></div>
+        <div class="col-md-6 col-lg reveal reveal-up delay-3"><div class="pipeline-step"><span class="pipeline-num">03</span><h3 class="fs-6 fw-bold mb-1">Purity Checks</h3><p class="small mb-0">Verifying dispersion, pH, EC, and seed vigor.</p></div></div>
+        <div class="col-md-6 col-lg reveal reveal-up delay-4"><div class="pipeline-step"><span class="pipeline-num">04</span><h3 class="fs-6 fw-bold mb-1">Field Feedback</h3><p class="small mb-0">Tracking canopy vigor, root push, and shelf life.</p></div></div>
+        <div class="col-md-12 col-lg reveal reveal-up delay-5"><div class="pipeline-step"><span class="pipeline-num">05</span><h3 class="fs-6 fw-bold mb-1">Sealed Dispatch</h3><p class="small mb-0">UV-safe, leak-proof packaging &amp; clear labels.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Journey -->
+  <section class="section-pad bg-soft" id="our-journey" style="scroll-margin-top:80px;">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-5 reveal reveal-left">
+          <span class="section-eyebrow">Our Journey</span>
+          <h2 class="section-title">Building Trust Through Consistent Milestones</h2>
+          <p class="mb-3">Practical reliability and long-term dealer and grower partnerships remain at the core of our expansion.</p>
+          <img src="assets/img/gallery-pomegranate.jpg" alt="Healthy orchard harvest" class="rounded-4 shadow-md w-100 object-fit-cover" style="aspect-ratio:4/3;">
+        </div>
+        <div class="col-lg-7 reveal reveal-right">
+          <div class="journey-timeline">
+            <div class="journey-item"><span class="badge bg-tint text-brand rounded-pill mb-2">Foundation</span><h3 class="fs-5 fw-bold mb-1">Registered in Panchvati, Nashik</h3><p class="small mb-0">Established Panacea Agro India Pvt. Ltd. focused on agro-input wholesale and distribution serving horticulture belts.</p></div>
+            <div class="journey-item"><span class="badge bg-tint text-brand rounded-pill mb-2">Portfolio Expansion</span><h3 class="fs-5 fw-bold mb-1">12 Specialized Agro Categories</h3><p class="small mb-0">Expanded across bio-pesticides, bio-fertilizers, fungicides, EDTA/Amino/Fulvic chelates, water-soluble NPK, and hybrid seeds.</p></div>
+            <div class="journey-item mb-0"><span class="badge bg-lime rounded-pill mb-2">Looking Ahead</span><h3 class="fs-5 fw-bold mb-1">Scaling Eco-Smart Partnerships</h3><p class="small mb-0">Growing our dealer ecosystem and expanding crop-specific technical advisory across Maharashtra and neighboring states.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-pad-sm bg-white">
+    <div class="container">
+      <div class="cta-banner py-4 px-4 px-md-5 reveal reveal-zoom">
+        <div class="row g-3 align-items-center position-relative" style="z-index:2;">
+          <div class="col-lg-8 text-white">
+            <h2 class="text-white fw-bold fs-2 mb-1">Interested in Partnering with Panacea Agro?</h2>
+            <p class="text-white-50 small mb-0">Reach our team for retail dealership enquiries, bulk orders, or our printable product catalogue.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html" class="btn btn-lime px-4">Get In Touch <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer pt-5">
+    <div class="container pb-4">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo-badge"><img src="assets/img/panacea-logo.png" alt="Panacea Agro India Pvt. Ltd."></div>
+          <p class="small mb-3 pe-lg-3">Eco-conscious agrochemicals, bio-fertilizers, chelated micronutrients, water-soluble NPK fertilizers, and hybrid seeds for Indian farmers.</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="footer-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small text-lime"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small text-lime"></i> About Us</a></li>
+            <li><a href="about.html#why-choose-us"><i class="bi bi-chevron-right small text-lime"></i> Why Choose Us</a></li>
+            <li><a href="about.html#rd-quality"><i class="bi bi-chevron-right small text-lime"></i> R&amp;D &amp; Quality</a></li>
+            <li><a href="products.html"><i class="bi bi-chevron-right small text-lime"></i> Products</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right small text-lime"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right small text-lime"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?cat=bio-pesticides"><i class="bi bi-chevron-right small text-lime"></i> Bio Pesticides</a></li>
+            <li><a href="products.html?cat=bio-fertilizers"><i class="bi bi-chevron-right small text-lime"></i> Bio Fertilizers</a></li>
+            <li><a href="products.html?cat=all-fungicides"><i class="bi bi-chevron-right small text-lime"></i> Fungicides</a></li>
+            <li><a href="products.html?cat=micro-nutrients"><i class="bi bi-chevron-right small text-lime"></i> Micro Nutrients</a></li>
+            <li><a href="products.html?cat=water-soluble"><i class="bi bi-chevron-right small text-lime"></i> Water Soluble</a></li>
+            <li><a href="products.html?cat=edta-chelated"><i class="bi bi-chevron-right small text-lime"></i> EDTA Chelated</a></li>
+            <li><a href="products.html?cat=seeds"><i class="bi bi-chevron-right small text-lime"></i> Hybrid Seeds</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Get In Touch</h4>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><span>Shop No. 6, Sr. No. 1560/1, Near English School, Panchvati, Nashik, Maharashtra - 422003, India</span></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><a href="tel:+919822000000" class="text-white text-decoration-none">+91 98220 00000 <small class="text-white-50">(Placeholder)</small></a></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><a href="mailto:info@panaceaagroindia.com" class="text-white text-decoration-none">info@panaceaagroindia.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+          <div>&copy; <span class="js-current-year">2026</span> <strong>Panacea Agro India Pvt. Ltd.</strong> All rights reserved.</div>
+          <div class="footer-credit">
+            Designed and Developed by <a href="https://dddigitalsolution.com/" target="_blank" rel="noopener" class="credit-link">Darshand Digital Solution LLP</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-stack no-print">
+    <button type="button" class="fab-backtop" id="fabBackTop" aria-label="Back to top">
+      <svg viewBox="0 0 48 48"><circle class="track" cx="24" cy="24" r="22"></circle><circle class="progress" cx="24" cy="24" r="22"></circle></svg>
+      <i class="bi bi-arrow-up fw-bold position-relative"></i>
+    </button>
+    <a href="https://wa.me/919822000000" target="_blank" rel="noopener" class="fab-whatsapp" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

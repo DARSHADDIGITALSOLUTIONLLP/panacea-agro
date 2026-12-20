@@ -1,0 +1,12 @@
+# Dependencies & leftover scaffold unused by static site
+node_modules/
+package-lock.json
+public/
+src/
+image.png
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
