@@ -819,28 +819,30 @@
 
       cropContent.innerHTML = window.PANACEA_CROPS.map((crop, i) => `
         <div class="tab-pane fade ${i === 0 ? 'show active' : ''}" id="pane-${escapeHTML(crop.id)}" role="tabpanel">
-          <div class="row g-4 align-items-center bg-white border rounded-4 p-3 p-md-4 shadow-sm">
-            <div class="col-lg-4">
-              <div class="rounded-4 overflow-hidden position-relative shadow-sm">
-                <img src="${escapeHTML(crop.image)}" alt="${escapeHTML(crop.name)} Crop Program" class="w-100 object-fit-cover" style="aspect-ratio:4/3;">
-                <div class="position-absolute bottom-0 start-0 end-0 p-3" style="background:linear-gradient(to top, rgba(4,25,13,0.88), transparent);">
-                  <h4 class="text-white fw-bold mb-1">${escapeHTML(crop.name)} Program</h4>
-                  <p class="small text-white-50 mb-0">${escapeHTML(crop.tagline)}</p>
+          <div class="bg-white border rounded-4 p-3 p-md-4 shadow-sm">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-4">
+                <div class="rounded-4 overflow-hidden position-relative shadow-sm">
+                  <img src="${escapeHTML(crop.image)}" alt="${escapeHTML(crop.name)} Crop Program" class="w-100 object-fit-cover" style="aspect-ratio:4/3;">
+                  <div class="position-absolute bottom-0 start-0 end-0 p-3" style="background:linear-gradient(to top, rgba(4,25,13,0.88), transparent);">
+                    <h4 class="text-white fw-bold mb-1">${escapeHTML(crop.name)} Program</h4>
+                    <p class="small text-white-50 mb-0">${escapeHTML(crop.tagline)}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-            <div class="col-lg-8">
-              <div class="row g-3">
-                ${crop.stages.map((st) => `
-                  <div class="col-12 col-sm-6">
-                    <div class="crop-stage-card">
-                      <span class="crop-stage-label">${escapeHTML(st.stage)}</span>
-                      <h5 class="fs-6 fw-bold mb-2">${escapeHTML(st.focus)}</h5>
-                      <ul class="list-unstyled mb-0 small">
-                        ${st.products.map((pn) => `<li class="d-flex align-items-center gap-2 py-1"><i class="bi bi-check-circle-fill text-brand"></i><span>${escapeHTML(pn)}</span></li>`).join('')}
-                      </ul>
-                    </div>
-                  </div>`).join('')}
+              <div class="col-lg-8">
+                <div class="row g-3">
+                  ${crop.stages.map((st) => `
+                    <div class="col-12 col-sm-6">
+                      <div class="crop-stage-card">
+                        <span class="crop-stage-label">${escapeHTML(st.stage)}</span>
+                        <h5 class="fs-6 fw-bold mb-2">${escapeHTML(st.focus)}</h5>
+                        <ul class="list-unstyled mb-0 small">
+                          ${st.products.map((pn) => `<li class="d-flex align-items-center gap-2 py-1"><i class="bi bi-check-circle-fill text-brand"></i><span>${escapeHTML(pn)}</span></li>`).join('')}
+                        </ul>
+                      </div>
+                    </div>`).join('')}
+                </div>
               </div>
             </div>
           </div>
